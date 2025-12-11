@@ -1,0 +1,110 @@
+@font-face {
+    font-family: "DS-Digital";
+    src: url("./fonts/DS-DIGI.TTF") format("truetype");
+    font-weight: 400;
+}
+
+
+body {
+    margin: 0;
+    background: url("https://en.reformsports.com/oxegrebi/2025/04/luleburgaz-basketbol1.webp");
+    background-size: cover;          /* Ensures image covers the whole area */
+    background-position: center;     /* Centers the image in the viewport */
+    background-repeat: no-repeat;    /* Prevents tiling */
+    background-attachment: fixed;    /* Keeps image in place during scroll */
+    height: 100vh;    
+    text-align: center;
+}
+
+.white-text {
+    color: white;
+    font-family: "Inter", Arial;
+    font-size: 3rem;
+}
+
+.container {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem auto;
+    padding: 1rem 10rem;
+    background-color: rgb(29, 16, 79);
+    border-radius: 2rem;
+    border: 10px solid white;
+    box-shadow: 0px 0px 10px #333333;
+    text-align: center;
+    transform: scale(0.8);
+}
+
+.basically-everything {
+    display: flex;
+    justify-content: space-around;
+    gap: 7rem;
+}
+
+.black-rectangle {
+    background-color: rgb(10, 10, 10);
+    height: 12rem;
+    width: 16rem;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.red-letters {
+    color: rgb(255, 87, 87);
+    font-family: "DS-Digital";
+    font-size: 12rem;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.plus-btn {
+    color: rgb(194, 218, 238);
+    background-color: rgb(29, 16, 79);
+    font-family: "DS-Digital";
+    border: 0.1rem solid rgb(194, 218, 238);
+    padding: 1rem 1.25rem;
+    border-radius: 0.5rem;
+    font-size: 2rem;
+}
+
+.plus-btn:hover {
+    cursor: pointer;
+    background-color: rgb(194, 218, 238);
+    color: rgb(29, 16, 79);
+    transition: all 0.2s ease;
+}
+
+.plus-btn:active {
+    filter: brightness(0.85); 
+}
+
+#clear-btn {
+    display: block;
+    margin: 3rem auto 2rem auto;
+    padding: 1rem 1.5rem;
+    background-color: rgb(194, 218, 238);
+    border: none;
+    color: rgb(29, 16, 79);
+    border-radius: 0.5rem;
+    font-family: "Inter", Arial;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#clear-btn:hover {
+    cursor: pointer;
+}
+
+#clear-btn:active {
+    filter: brightness(0.85);
+}
